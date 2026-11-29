@@ -35,6 +35,10 @@ Other code paths (the precomputed contribution matrix, a faster pipeline) should
   `p`, `q`, and `p_2021` (the rule used before #13, for comparison only).
 - `<mode>/effect_size_significant_axes_<aspect>_<sentiment>.tsv`: axes with q <= 0.05, by `|diff_a_b|`.
 - `<mode>/cell_means.tsv`: observed mean per axis for each aspect × sentiment cell.
+- `second_moment/top_two_stability.tsv`: how often each axis is among the two highest-intensity significant
+  axes of its cell when the cell's sentences are resampled with replacement (B = 1,000, seed 2021, null mean
+  held fixed), with a 95% percentile interval for `diff_a_b` (`scripts/top_two_stability.py`, #39). Lists the
+  top two axes of each cell and every axis that enters the top two in at least one resample.
 - `CHANGES.md`: how the corrected test differs from the tables the notebooks produced before #13.
 
 The full tables from notebook 1 are not committed (about 70 MB each). Their sha256: bias `698f0464294714efd0588f13a8aebd66cac58ee5b456e3c010b0e834fb83dd2d`,
