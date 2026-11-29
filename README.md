@@ -7,6 +7,7 @@ https://peerj.com/articles/cs-644/
 
 The two highest-intensity microframes for each aspect of the SemEval-2014 restaurant reviews (notebook 4, from `reference/semeval14/`), each placed at its microframe bias against the null model, B<sub>f</sub><sup>Pos</sup> − B<sub>f</sub><sup>NULL</sup> for positive and B<sub>f</sub><sup>Neg</sup> − B<sub>f</sub><sup>NULL</sup> for negative reviews; a hollow marker means that bias is not significant (BH q > 0.05).
 Figure 1B of the PeerJ paper carries the same axis labels but plots the difference between positive and negative reviews, B<sub>f</sub><sup>Pos</sup> − B<sub>f</sub><sup>Neg</sup>, which no test covers (#23). The side each review group leans to is the same except for credible – incredible in positive price reviews, whose bias against the null is not significant; the magnitudes differ (cheap – expensive, for example, is 0.015 against the null and 0.049 between the two groups). One microframe also changed with the corrected test in #13: the second one for negative price reviews is now necessary – unnecessary instead of uninspiring – inspiring.
+The significance test does not rank the microframes, and some ranks rest on small gaps. When each cell's sentences are resampled with replacement, the same two microframes come out on top in 91% of resamples for positive food and 82% for positive ambience, in 42–64% for the other cells, and in 9% for negative price, where eight microframes each reach the top two in 14–34% of resamples (`reference/semeval14/second_moment/top_two_stability.tsv`, #39).
 
 **Install**
 
